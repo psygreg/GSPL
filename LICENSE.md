@@ -1,0 +1,192 @@
+# Gregory Software Public License (GSPL)
+
+**Version 1.0 — 2026**
+
+Copyright (C) 2026 Gregory Software  
+License Steward: Gregory Software — https://github.com/psygreg/GSPL
+
+> **Notice:** This is a new **source-available** license adapted from the principles of the GNU General Public License, version 2 (GPL-2.0), with restrictions on the use of the Program for AI/LLM Training. It does **not** meet the Open Source Initiative's Open Source Definition because it restricts use for AI/LLM training, and it is not an open source license. It is not the GNU GPL, is not affiliated with or endorsed by the Free Software Foundation, and must not be identified as the GNU GPL.
+
+## Preamble
+
+Licenses for software and other kinds of works define how those works may be used, copied, modified, and shared. The Gregory Software Public License (GSPL) is a source-available license that uses a copyleft approach: if you distribute copies of the Program or works based on it, you must pass on the same permissions to recipients and give them access to the Source Code. The GSPL is not an open source license: it places restrictions on the use of the Program for AI/LLM Training.
+
+The GSPL is based on the principles of the GNU General Public License, version 2, but adds specific conditions concerning the use of the Program for artificial intelligence and large language model (AI/LLM) training. Those conditions are designed to ensure that code licensed under the GSPL may be used for AI/LLM Training only when the resulting model is an Open-Weights Model, and that the model's weights are released openly together with the model itself, rather than being kept closed or released only later. These conditions are an integral part of the GSPL, and because of them the GSPL does not meet the Open Source Initiative's Open Source Definition. Using the Program for AI/LLM Training without complying with them is outside the permissions granted by this License.
+
+To protect your rights, we need restrictions that forbid anyone from denying you these rights or asking you to surrender them. These restrictions translate into certain responsibilities for you if you distribute copies of the Program, if you modify it, or if you use it for AI/LLM Training.
+
+For example, if you distribute copies of the Program, whether gratis or for a fee, you must give the recipients all the rights that you have. You must make sure that they, too, receive or can get the Source Code. And you must show them these terms so they know their rights.
+
+We protect your rights with two steps: (1) assert copyright in the Program, and (2) offer you this License, which gives you legal permission to copy, distribute, modify, and (subject to Section 11) use the Program for AI/LLM Training.
+
+Also, for each author's protection and ours, we want to be certain that everyone understands that there is no warranty for the Program. If the Program is modified by someone else and passed on, we want its recipients to know that what they have is not the original, so that any problems introduced by others will not reflect on the original authors' reputations.
+
+Finally, any source-available program is threatened constantly by software patents and by the risk that AI/LLM training will be used to appropriate the Program while keeping resulting models closed. We wish to avoid the danger that redistributors of the Program will individually obtain patent licenses, or train models on the Program while withholding or delaying the release of model weights, in effect making the Program proprietary. To prevent this, we have made it clear that any patent must be licensed for everyone's permitted use or not licensed at all, and that AI/LLM Training using the Program is permitted only for Open-Weights Models whose weights are released together with the model.
+
+The precise terms and conditions for copying, distribution, modification, and AI/LLM Training follow.
+
+## TERMS AND CONDITIONS
+
+### 0. Definitions
+
+For the purposes of this License:
+
+- **"This License"** means the Gregory Software Public License, Version 1.0, and any later version published by the License Steward under Section 9.
+- **"License Steward"** means Gregory Software (https://github.com/psygreg/GSPL), the original author of this License, or a person or organization designated by Gregory Software to publish revised or new versions of this License.
+- **"Program"** means any copyrightable work — including source code, object code, documentation, data, or other material — that a copyright holder licenses under this License by including the notice described in the "How to Apply These Terms" section or by otherwise stating that the work is licensed under the GSPL.
+- **"Modified Version"** or **"work based on the Program"** means the Program itself or any work that contains the Program or a portion of it, whether verbatim, modified, translated, or combined with other material, and that would be a derivative work under applicable copyright law.
+- **"Distribute"** means to copy, publish, sublicense, transfer, or otherwise make the Program or a Modified Version available to any third party, whether by physical media, download, network access, or any other means. **"Distribution"** has a corresponding meaning.
+- **"Source Code"** means the preferred form of a work for making modifications to it, as further described in Section 3.
+- **"AI/LLM Training"** means any use of the Program or a Modified Version, in whole or in substantial part, as training data, fine-tuning data, alignment or preference data, evaluation data for training, distillation material, or input for generating synthetic training data, in order to develop, pre-train, continue training, fine-tune, instruction-tune, align, distill, or otherwise improve any artificial intelligence or machine learning model, including a large language model, code-generation model, multimodal model, or other neural network.
+- **"Trained Model"** means any AI or machine learning model, or any set of model parameters or weights, produced, trained, fine-tuned, aligned, distilled, or improved through AI/LLM Training that uses the Program or a Modified Version.
+- **"Model Weights"** means the learned parameters, numerical values, checkpoints, or other weights of a Trained Model, including the final weights and any weights necessary to reproduce or run the Trained Model.
+- **"Open-Weights Model"** means a Trained Model for which all of the following are true:
+  1. the Model Weights, together with the model architecture, configuration, tokenizer, and inference code needed for a person skilled in the art to run and study the model, are publicly released and made available to anyone at no charge (or at no more than the reasonable cost of distribution);
+  2. the Model Weights are released under this License or under another license that permits any person to use, copy, study, modify, and redistribute the Model Weights and the model for any purpose, including commercial purposes, subject only to reasonable attribution, notice, or share-alike requirements (and, if the Model Weights are released under this License, subject to the terms of this License); and
+  3. access to the model is not limited to a hosted service, API, demonstration, or other remote access, and the Model Weights are not kept confidential, proprietary, or subject to a delayed release.
+- **"Release"** of a Trained Model means the first distribution, publication, or making available of the Trained Model, or of any hosted service or API that provides access to it, to any third party.
+
+### 1. Verbatim Copying
+
+You may copy and distribute unmodified copies of the Program's Source Code as you receive it, in any medium, provided that you:
+
+(a) prominently and appropriately include on each copy the copyright notice and any disclaimer of warranty that applies to the Program;
+
+(b) keep intact every notice that refers to this License, including the absence of any warranty; and
+
+(c) give each recipient of a copy of the Program a copy of this License together with the Program.
+
+You may charge a fee for the physical act of transferring a copy, and you may offer warranty protection in exchange for a fee.
+
+### 2. Modified Versions
+
+You may modify one or more copies of the Program, or any portion of it, creating a Modified Version, and copy and distribute the Modified Version under the terms of Section 1, provided that you also meet all of the following conditions:
+
+(a) You must cause the modified files to carry prominent notices stating that you changed the files and the date of any change.
+
+(b) You must license the Modified Version, as a whole, at no charge to all third parties under the terms of this License.
+
+(c) If the modified program normally reads commands interactively when run, you must cause it, when run in the most ordinary way, to print or display an announcement that includes: an appropriate copyright notice; a notice that there is no warranty (or a statement that you provide a warranty); and a notice that users may redistribute the program under the terms of this License, together with instructions on how to view a copy of this License. If the Program itself is interactive but does not normally print such an announcement, your Modified Version is not required to print one.
+
+These requirements apply to the Modified Version as a whole. If identifiable parts of the work are not derived from the Program and can reasonably be considered separate and independent works, then this License does not apply to those separate parts when you distribute them as separate works. However, if you distribute those parts as part of a whole that is a work based on the Program, the whole must be licensed under this License, and the permissions granted by this License extend to the entire whole, including each part, regardless of who wrote it.
+
+### 3. Distribution in Object Code or Executable Form
+
+You may copy and distribute the Program or a Modified Version in object code or executable form under the terms of Sections 1 and 2, provided that you also do one of the following:
+
+(a) Accompany it with the complete corresponding machine-readable Source Code, which must be distributed under the terms of Sections 1 and 2 on a medium customarily used for software interchange; or
+
+(b) Accompany it with a written offer, valid for at least three years, to give any third party, for a charge no more than your cost of physically performing source distribution, a complete machine-readable copy of the corresponding Source Code, to be distributed under the terms of Sections 1 and 2 on a medium customarily used for software interchange; or
+
+(c) Accompany it with the information you received as to the offer to distribute corresponding Source Code. This alternative is allowed only for noncommercial distribution and only if you received the program in object code or executable form with such an offer, in accordance with subsection (b).
+
+The Source Code for a work means the preferred form of the work for making modifications to it. For an executable work, complete Source Code means all the source code for all modules it contains, plus any associated interface definition files, plus the scripts used to control compilation and installation of the executable. As a special exception, the Source Code distributed need not include anything that is normally distributed, in either source or binary form, with the major components (compiler, kernel, and so on) of the operating system on which the executable runs, unless that component itself accompanies the executable.
+
+If distribution of object code or executable form is made by offering access to copy from a designated place, then offering equivalent access to copy the Source Code from the same place counts as distribution of the Source Code, even if third parties are not compelled to copy the Source Code along with the object code.
+
+### 4. Restrictions on Copying, Modifying, Distributing, and Training
+
+You may not copy, modify, sublicense, distribute, or use the Program for AI/LLM Training except as expressly provided by this License. Any other attempt to do any of those things is void and automatically terminates your rights under this License. However, parties who have received copies, or rights, from you under this License will not have their licenses terminated so long as they remain in full compliance with this License.
+
+### 5. Acceptance of the License
+
+You are not required to accept this License, because you have not signed it. However, nothing else grants you permission to modify or distribute the Program or to use it for AI/LLM Training. Those actions are prohibited by law if you do not accept this License. Therefore, by modifying or distributing the Program (or any work based on the Program), or by using the Program for AI/LLM Training, you indicate your acceptance of this License and all of its terms and conditions for copying, distributing, modifying, and using the Program for AI/LLM Training.
+
+### 6. Automatic Licensing of Recipients
+
+Each time you redistribute the Program or a Modified Version, the recipient automatically receives a license from the original licensor to copy, distribute, modify, and use the Program for AI/LLM Training, subject to this License. You may not impose any further restrictions on the exercise of the rights granted by this License. You are not responsible for enforcing compliance by third parties.
+
+### 7. Patents and Conflicting Conditions
+
+If, as a consequence of a court judgment, an allegation of patent infringement, or any other reason not limited to patent issues, conditions are imposed on you (whether by court order, agreement, or otherwise) that conflict with the conditions of this License, they do not excuse you from the conditions of this License. If you cannot distribute so as to satisfy both your obligations under this License and any other pertinent obligations, then you may not distribute the Program at all. For example, if a patent license would not permit royalty-free redistribution of the Program by all those who receive copies directly or indirectly through you, then the only way to satisfy both it and this License would be to refrain entirely from distributing the Program.
+
+If any portion of this section is held invalid or unenforceable in a particular circumstance, the balance of the section is intended to apply, and the section as a whole is intended to apply in other circumstances.
+
+It is not the purpose of this section to induce you to infringe any patent or other property right, or to contest the validity of any such claim. This section has the sole purpose of protecting the integrity of the source-available software distribution system implemented by public license practices. Many people have made generous contributions to the wide range of software distributed through that system in reliance on consistent application of that system. It is up to the author or donor to decide whether they are willing to distribute software through any other system, and a licensee cannot impose that choice. This section is intended to make thoroughly clear what is believed to be a consequence of the rest of this License.
+
+### 8. Geographic Limitations
+
+If the distribution or use of the Program is restricted in certain countries, either by patents or by copyrighted interfaces, the original copyright holder who places the Program under this License may add an explicit geographic distribution limitation that excludes those countries, so that distribution is permitted only in or among countries not excluded. In that case, this License incorporates the limitation as if it were written in the body of this License.
+
+### 9. Revised Versions
+
+The License Steward may publish revised or new versions of the Gregory Software Public License from time to time. New versions will be similar in spirit to the present version but may differ in detail to address new problems or concerns. Each version will be given a distinguishing version number.
+
+Each published version of this License remains available for use at https://github.com/psygreg/GSPL or another location designated by the License Steward, and publishing a later version does not revoke or invalidate an earlier version. A developer may choose to apply any published version of this License, including an earlier version, to a Program for which the developer holds the copyright, and may continue using that earlier version after a later version has been published. Rights under the version specified in a Program's notices are not revoked by the publication of a later version.
+
+If the Program specifies a version number of this License that applies to it and states "or any later version," you may choose to follow the terms and conditions of that version or of any later version published by the License Steward. If the Program specifies a version number of this License without stating "or any later version," you may follow the terms and conditions of that specified version. If the Program does not specify a version number of this License, you may choose any version ever published by the License Steward.
+
+### 10. Exceptions and Separate Agreements
+
+If you wish to incorporate parts of the Program into other programs whose distribution conditions are different, or to use the Program for AI/LLM Training under terms that differ from Section 11, you must request permission from the copyright holder. The copyright holder may, in its sole discretion, grant an exception or enter into a separate agreement. Any exception or separate agreement is effective only if it is in writing and signed by the copyright holder (or an authorized representative), and it applies only to the specific use, program, or model described in that writing. Absent such a writing, this License governs.
+
+### 11. AI/LLM Training Conditions
+
+This Section 11 is a condition of the permissions granted by this License. It applies to any use of the Program or a Modified Version for AI/LLM Training, whether the Program is used directly or through a Modified Version, and whether the training is carried out by you or on your behalf.
+
+**(a) Open-weights-only training.** You may use the Program or a Modified Version for AI/LLM Training only if the resulting Trained Model is released as an Open-Weights Model and its Model Weights are released in accordance with subsection (b). Training a model for the purpose of keeping its Model Weights closed, proprietary, confidential, or delayed is prohibited.
+
+**(b) Release together with the model; no delay.** If you use the Program or a Modified Version for AI/LLM Training, you must publicly release the Model Weights of the resulting Trained Model as open weights, together with the model itself, at the time the Trained Model is first distributed, published, or made available to any third party (including through a hosted service or API), and in any event no later than the model itself. You may not release, publish, distribute, or make the Trained Model available to any third party before releasing its Model Weights as open weights. Delaying the release of Model Weights while releasing or making available the Trained Model or a service based on it is not permitted.
+
+**(c) Content of the open-weights release.** The release required by this Section 11 must satisfy the definition of an Open-Weights Model in Section 0 and must include all Model Weights and the architecture, configuration, tokenizer, and inference code needed for the public to run, study, modify, and redistribute the model. Making the Trained Model available only through an API, hosted service, demonstration, or other remote access does not satisfy this requirement. The Model Weights may be released under this License or under another license that meets the requirements of the Open-Weights Model definition.
+
+**(d) No circumvention.** You may not do indirectly, through a third party, affiliate, contractor, intermediary, or synthetic-data pipeline, anything that this Section 11 prohibits you from doing directly.
+
+**(e) Failure to comply.** Any use of the Program or a Modified Version for AI/LLM Training that does not comply with this Section 11 is outside the scope of the permissions granted by this License and automatically terminates your rights under this License. The copyright holder may reinstate your rights only in writing. Termination under this subsection does not affect the rights of parties who received the Program or a Modified Version from you and who remain in full compliance with this License.
+
+**(f) Model outputs.** Except as provided in subsection (c) and elsewhere in this License, this License does not require training data or documentation of a Trained Model to be released under this License, and does not require outputs generated by a Trained Model to be licensed under this License, unless those outputs themselves contain or are derived from the Program or a Modified Version in a way that infringes the copyright holder's rights.
+
+**(g) Notice.** When you distribute or make available a Trained Model trained using the Program, you must include a prominent notice stating that the Trained Model was trained using code licensed under the Gregory Software Public License and that its Model Weights are released in compliance with Section 11, together with a copy of this License.
+
+### 12. Disclaimer of Warranty
+
+THE PROGRAM IS LICENSED FREE OF CHARGE. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE PROGRAM IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR, OR CORRECTION. SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES, SO THE ABOVE EXCLUSION MAY NOT APPLY TO YOU.
+
+### 13. Limitation of Liability
+
+IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MAY MODIFY AND/OR REDISTRIBUTE THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS), EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+## END OF TERMS AND CONDITIONS
+
+## How to Apply These Terms
+
+To apply the GSPL to a new program, add the following notices to the program. It is safest to attach them to the start of each source file to most effectively convey the exclusion of warranty, and each file should have at least the copyright line and a pointer to where the full notice is found. Replace `<program name>` and `<brief description>` with your program's details, and replace `2026` and `Gregory Software` with the year and name of the program's copyright holder (the example below uses the License Steward's details).
+
+```
+<program name> — <brief description of what it does>
+Copyright (C) 2026 Gregory Software
+
+This program is source-available software: you can redistribute it and/or modify
+it under the terms of the Gregory Software Public License (GSPL),
+Version 1.0, as published by the License Steward, either version 1.0
+of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+Gregory Software Public License for more details.
+
+You should have received a copy of the Gregory Software Public License
+along with this program.  If not, obtain a copy from
+https://github.com/psygreg/GSPL or contact the copyright holder.
+
+In addition, Section 11 of the Gregory Software Public License requires
+that any use of this program for AI/LLM Training result in an
+Open-Weights Model whose Model Weights are released together with the
+model itself.
+```
+
+If the program is interactive, make it output a short notice like this when it starts in an interactive mode:
+
+```
+<Program name>  Copyright (C) 2026 Gregory Software
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show w'.
+This is source-available software, and you are welcome to redistribute it under
+certain conditions; type `show c' for details.
+```
+
+The hypothetical commands `show w' and `show c' should show the appropriate parts of the GSPL. Of course, the commands you use may be called something other than `show w' and `show c'; they could even be mouse-clicks or menu items — whatever suits your program.
+
+You should also get your employer (if you work as a programmer) or your school, if any, to sign a copyright disclaimer for the program, if necessary.
+
+Include the full text of this License in a file named `LICENSE` or `COPYING` in the program's distribution, keep the copyright and license notices in each source file, and refer to https://github.com/psygreg/GSPL for the canonical text of the License.
